@@ -1,0 +1,16 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Local tools and generated output
+node_modules/
+dist/
+artifacts/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+/.openidea/
